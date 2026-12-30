@@ -9,10 +9,10 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.example</groupId>
-	<artifactId>ProductManagement</artifactId>
+	<artifactId>product-catalog</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>ProductManagement</name>
-	<description/>
+	<name>Product Catalog</name>
+	<description>Web application for managing a product catalog and inventory.</description>
 	<url/>
 	<licenses>
 		<license/>
